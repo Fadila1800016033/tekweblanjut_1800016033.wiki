@@ -287,28 +287,26 @@ Jangan lupa hidupkan XAMPP Apache dan MySql sebelum membuka localhost tersebut.
 
 1) Buka folder yang ingin di push kemudian klik kanan pilih GitBush Here 
 
-
-
 2) Setelah itu tuliskan perintah git init untuk menginisialisasi 
 
-
+![git1](https://user-images.githubusercontent.com/62318507/79426355-43d17a80-7fed-11ea-8635-19e36b7d7431.PNG)
 
 3) Kemudian tuliskan perintah git status untuk melihat file apa saja yang belum di push 
 
-
+![git2](https://user-images.githubusercontent.com/62318507/79426360-4502a780-7fed-11ea-9772-a0035288e624.PNG)
 
 4) Kemudian tuliskan perintah git add . untuk memsukan file yang belum terpush 
 
-
+![git3](https://user-images.githubusercontent.com/62318507/79426363-46cc6b00-7fed-11ea-95a8-9a03625aa26f.PNG)
 
 5) Setelah itu tuliskan perintah git commit -m "nama comit" 
 
-
+![git4](https://user-images.githubusercontent.com/62318507/79426375-492ec500-7fed-11ea-84bb-2ffe73e42e03.PNG)
 
 6) kemudian https://github.com/Fadila1800016033/tekweblanjut_1800016033 
 
-
+![git5](https://user-images.githubusercontent.com/62318507/79426378-49c75b80-7fed-11ea-9334-9cced9609889.PNG)
 
 7) Setelah itu baru push file tersebut jika berhasil maka akan seperti gambar berikut 
 
-
+![git6](https://user-images.githubusercontent.com/62318507/79426403-5055d300-7fed-11ea-87a5-c1fa646ccc19.PNG)
