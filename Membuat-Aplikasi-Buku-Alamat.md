@@ -280,3 +280,35 @@ Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data.(62
 ![last2](https://user-images.githubusercontent.com/62318507/79417830-5c399900-7fdd-11ea-839c-3d114dc9cae8.PNG) 
 
 Jangan lupa hidupkan XAMPP Apache dan MySql sebelum membuka localhost tersebut.
+
+
+
+# Cara Mempush Data Ke Github 
+
+1) Buka folder yang ingin di push kemudian klik kanan pilih GitBush Here 
+
+
+
+2) Setelah itu tuliskan perintah git init untuk menginisialisasi 
+
+
+
+3) Kemudian tuliskan perintah git status untuk melihat file apa saja yang belum di push 
+
+
+
+4) Kemudian tuliskan perintah git add . untuk memsukan file yang belum terpush 
+
+
+
+5) Setelah itu tuliskan perintah git commit -m "nama comit" 
+
+
+
+6) kemudian https://github.com/Fadila1800016033/tekweblanjut_1800016033 
+
+
+
+7) Setelah itu baru push file tersebut jika berhasil maka akan seperti gambar berikut 
+
+
